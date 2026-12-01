@@ -1,0 +1,12 @@
+main:
+  - title: "学术发表"
+    url: /zh/publications/
+
+  - title: "学术报告"
+    url: /zh/talks/
+
+  - title: "教学"
+    url: /zh/teaching/
+
+  - title: "简历"
+    url: /zh/cv/
